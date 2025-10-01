@@ -1,0 +1,13 @@
+Tâche,Nature,Durée,Prérequis,durée_add_début,durée_add_fin
+K,Mixage,6,I J,-,-
+A,Ecriture du scénario,30,-,-,-
+H,Synchronisation,3,F G,-,-
+D,Découpage technique,4,A C,-,-
+G,Tournages intérieurs,12,D E F,-,-
+L,Tirage,1,-,-,"K:2"
+B,Casting,12,-,-,"A:15"
+J,Son,7,H,"I:3",-
+C,Choix du lieu de tournage,8,-,-,"A:20"
+F,Tournages extérieurs,10,A B C D,-,-
+I,Montage,14,H,-,-
+E,Décors,7,C D,-,-

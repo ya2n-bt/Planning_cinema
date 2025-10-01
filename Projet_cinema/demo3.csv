@@ -1,0 +1,9 @@
+Tâche,Nature,Durée,Prérequis,durée_add_début,durée_add_fin
+A,Préparer les légumes,20,-,-,-
+B,Cuisson entrée,15,A,-,A:0
+C,Préparer la sauce entrée,10,A,5,-
+D,Cuisson plat principal,30,B,-,B:10
+E,Préparer garniture,15,-,-,-
+F,Cuisson garniture,20,E,0,-
+G,Dressage des assiettes,10,B D F,-,-
+H,Service,5,G,-,-

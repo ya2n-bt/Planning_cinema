@@ -1,0 +1,26 @@
+[project]
+name = "cinim"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Alexis VINCENT", email = "alexis.vincent@etu.univ-tours.fr" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "collection>=0.1.6",
+    "matplotlib>=3.10.1",
+    "networkx>=3.4.2",
+    "pandas>=2.2.3",
+    "pytest>=8.3.5",
+    "pytest-cov>=6.1.1",
+    "rich>=14.0.0",
+    "streamlit>=1.45.0",
+]
+
+[project.scripts]
+cinim = "cinim:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
